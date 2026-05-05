@@ -28994,11 +28994,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\basti\\Desktop\\brassage\\App\\MonApp.csproj",
+      "projectUniqueName": "C:\\Users\\basti\\Desktop\\brassage\\App_brassage\\App\\MonApp.csproj",
       "projectName": "MonApp",
-      "projectPath": "C:\\Users\\basti\\Desktop\\brassage\\App\\MonApp.csproj",
+      "projectPath": "C:\\Users\\basti\\Desktop\\brassage\\App_brassage\\App\\MonApp.csproj",
       "packagesPath": "C:\\Users\\basti\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\basti\\Desktop\\brassage\\App\\obj\\",
+      "outputPath": "C:\\Users\\basti\\Desktop\\brassage\\App_brassage\\App\\obj\\",
       "projectStyle": "PackageReference",
       "crossTargeting": true,
       "configFilePaths": [

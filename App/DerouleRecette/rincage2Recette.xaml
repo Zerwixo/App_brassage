@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MonApp.Rincage2RecettePage"
+             Title="Rincage 2">
+
+    <Grid Padding="24" RowDefinitions="Auto,*,Auto" RowSpacing="20">
+        <Button Grid.Row="0"
+                Text="Retour"
+                FontSize="14"
+                HorizontalOptions="Start"
+                Clicked="Retour_Clicked" />
+
+        <VerticalStackLayout Grid.Row="1" Spacing="12">
+            <Label Text="Rincage 2" Style="{StaticResource Headline}" />
+            <Label x:Name="rincageLabel" />
+            <Label Text="Faire le rincage" FontSize="16" />
+            <CheckBox x:Name="rincageCheck" CheckedChanged="RincageCheck_Changed" />
+        </VerticalStackLayout>
+
+        <Button Grid.Row="2"
+                x:Name="suivantButton"
+                Text="Suivant"
+                IsEnabled="False"
+                Clicked="Suivant_Clicked"
+                HorizontalOptions="Fill" />
+    </Grid>
+
+</ContentPage>

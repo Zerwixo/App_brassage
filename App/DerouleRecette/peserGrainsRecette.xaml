@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MonApp.PeserGrainsRecettePage"
+             Title="Peser Les Grains">
+
+    <Grid Padding="24" RowDefinitions="Auto,*,Auto" RowSpacing="20">
+        <Button Grid.Row="0"
+                Text="Retour"
+                FontSize="14"
+                HorizontalOptions="Start"
+                Clicked="Retour_Clicked" />
+
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Il faut peser tous les grains avant de continuer." Style="{StaticResource Headline}" />
+                <Label x:Name="nomRecetteLabel" />
+
+                <VerticalStackLayout x:Name="grainsChecklistLayout" Spacing="12"
+                                     BindableLayout.ItemsSource="{Binding GrainItems}">
+                    <BindableLayout.ItemTemplate>
+                        <DataTemplate>
+                            <VerticalStackLayout Spacing="4">
+                                <Label Text="{Binding DisplayText}" FontSize="16" />
+                                <CheckBox IsChecked="{Binding IsChecked}" CheckedChanged="GrainCheck_Changed" />
+                            </VerticalStackLayout>
+                        </DataTemplate>
+                    </BindableLayout.ItemTemplate>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <Button Grid.Row="2"
+                x:Name="suivantButton"
+                Text="Suivant"
+                IsEnabled="False"
+                Clicked="Suivant_Clicked"
+                HorizontalOptions="Fill" />
+    </Grid>
+
+</ContentPage>

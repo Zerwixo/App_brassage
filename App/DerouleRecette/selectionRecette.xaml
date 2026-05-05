@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MonApp.SelectionRecettePage"
+             Title="Demarrer Recette">
+
+    <Grid Padding="24" RowDefinitions="Auto,*,Auto" RowSpacing="20">
+        <Button Grid.Row="0"
+                Text="Retour"
+                FontSize="14"
+                HorizontalOptions="Start"
+                Clicked="Retour_Clicked" />
+
+        <VerticalStackLayout Grid.Row="1" Spacing="14">
+            <Label Text="Choisir une recette" Style="{StaticResource Headline}" />
+            <Picker x:Name="recettePicker" Title="Recettes enregistrees" FontSize="18" />
+        </VerticalStackLayout>
+
+        <Button Grid.Row="2"
+                Text="Suivant"
+                HorizontalOptions="Fill"
+                Clicked="Suivant_Clicked" />
+    </Grid>
+
+</ContentPage>

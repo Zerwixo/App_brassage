@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MonApp.AjoutIngredient">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Button
+                x:Name="retour"
+                Text="← Retour"
+                FontSize="14"
+                Padding="10,6"
+                HorizontalOptions="Start"
+                Clicked="retour_Clicked" />
+
+            <Label
+                Text="Ajouter un ingredient"
+                FontSize="28"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <Label
+                Text="Nom"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+            <Entry
+                x:Name="nomIngredientEntry"
+                Placeholder="Nom de l'ingredient"
+                TextColor="White"
+                PlaceholderColor="Gray"
+                FontSize="18" />
+
+            <Label
+                Text="Rendement (%)"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+            <Entry
+                x:Name="rendementEntry"
+                Placeholder="Ex: 78.5"
+                Keyboard="Numeric"
+                TextColor="White"
+                PlaceholderColor="Gray"
+                FontSize="18" />
+
+            <Label
+                Text="Couleur (EBC)"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+            <Entry
+                x:Name="couleurEntry"
+                Placeholder="Ex: 12"
+                Keyboard="Numeric"
+                TextColor="White"
+                PlaceholderColor="Gray"
+                FontSize="18" />
+
+            <Label
+                Text="Type"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+            <Picker
+                x:Name="typePicker"
+                Title="Choisis un type"
+                FontSize="18" />
+
+            <Button
+                x:Name="valider"
+                Text="Valider" 
+                SemanticProperties.Hint="Permet de valider l'ajout de l'ingredient"
+                Clicked="valider_Clicked"
+                HorizontalOptions="Fill" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MonApp.TimerEbulitionRecettePage"
+             Title="Timer Ebulition">
+
+    <Grid Padding="24" RowDefinitions="Auto,*,Auto,Auto" RowSpacing="20">
+        <Button Grid.Row="0"
+                Text="Retour"
+                FontSize="14"
+                HorizontalOptions="Start"
+                Clicked="Retour_Clicked" />
+
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout Spacing="14">
+                <Label x:Name="titreLabel"
+                       Text="Timer ebulition"
+                       Style="{StaticResource Headline}" />
+
+                <Label x:Name="consignePremierLabel" FontSize="16" />
+
+                <HorizontalStackLayout Spacing="8">
+                    <CheckBox x:Name="premierHoublonCheck" CheckedChanged="PremierHoublonCheck_Changed" />
+                    <Label Text="Premier houblon ajoute" VerticalOptions="Center" />
+                </HorizontalStackLayout>
+
+                <Label x:Name="consigneDeuxiemeLabel" FontSize="15" />
+                <Label x:Name="consigneTroisiemeLabel" FontSize="15" />
+
+                <Label x:Name="tempsRestantLabel"
+                       Text="00:00"
+                       FontSize="42"
+                       HorizontalTextAlignment="Center" />
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <Button Grid.Row="2"
+                x:Name="startPauseButton"
+                Text="Lancer"
+                IsEnabled="False"
+                Clicked="StartPause_Clicked"
+                HorizontalOptions="Fill" />
+
+        <Button Grid.Row="3"
+                x:Name="suivantButton"
+                Text="Suivant"
+                IsEnabled="False"
+                Clicked="Suivant_Clicked"
+                HorizontalOptions="Fill" />
+    </Grid>
+
+</ContentPage>

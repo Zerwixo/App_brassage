@@ -1,17 +1,24 @@
+namespace MonApp;
 
 public class Recettes
 {
-    public Dictionary<GrainType, int> grains;
-    public int eauEmpetage;
-    public Dictionary<AdditifType, int> additifs;
+    public string nomRecette;
+    public float volumeFinal;
+    public float VolumeFinal
+    {
+        get => volumeFinal;
+        set => volumeFinal = value;
+    }
+    public Dictionary<string, int> grains;
+    public float ratioEauParKg;
+    public float eauEmpatage;
+    public Dictionary<string, int> additifs;
     // a mettre tout de suite dans l'eau
-    public int temperatureEauEmpetage;
+    public int temperatureEauEmpatage;
     // on chauffe l'eau (possible a distance)
-    // si eau chaude : empetage (mettre grains)
-    public int levure;
+    // si eau chaude : empatage (mettre grains)
     public int timer1;
-    public int PH;
-    // apres 30 mins alarme tester le PH
+
     // alarme a la fin du timer
     public int temperatureMoshOut;
     // lancer le chauffe eau au mosh out
@@ -27,8 +34,16 @@ public class Recettes
 
     // chauffer a ebulition
     // alarme quand ebulition atteinte
-    public Dictionary<HoublonType, int> houblons;
-    public int timerEmulition;
+    public Dictionary<string, int> houblons;
+    public int timerEbulition;
     // on met le 1er au debut, le deuxieme 15 min de la fin et 3eme a la fin
-    // mise en fermetteur + levure
+    // mise en fermenteur
+
+    public Recettes()
+    {
+        nomRecette = string.Empty;
+        grains = new Dictionary<string, int>();
+        additifs = new Dictionary<string, int>();
+        houblons = new Dictionary<string, int>();
+    }
 }

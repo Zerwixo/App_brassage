@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+			 xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+			 x:Class="MonApp.HoublonsPage"
+			 Title="Houblons">
+
+	<Grid Padding="24" RowDefinitions="Auto,*,Auto" RowSpacing="20">
+		<HorizontalStackLayout Grid.Row="0" Spacing="10">
+			<Button Text="Retour" Clicked="Retour_Clicked" FontSize="14" />
+			<Button Text="Menu" Clicked="Menu_Clicked" FontSize="14" />
+		</HorizontalStackLayout>
+
+		<VerticalStackLayout Grid.Row="1" Spacing="14">
+			<Label Text="Etape 5: Houblons" Style="{StaticResource Headline}" />
+			<Picker x:Name="houblonPicker" Title="Choisir un houblon" FontSize="18" />
+			<Entry x:Name="quantiteHoublonEntry" Placeholder="Quantite (g)" Keyboard="Numeric" FontSize="18" />
+			<Button Text="Enregistrer" Clicked="Enregistrer_Clicked" />
+		</VerticalStackLayout>
+
+		<Button Grid.Row="2"
+				Text="Suivant"
+				Clicked="Suivant_Clicked"
+				HorizontalOptions="Fill" />
+	</Grid>
+
+</ContentPage>

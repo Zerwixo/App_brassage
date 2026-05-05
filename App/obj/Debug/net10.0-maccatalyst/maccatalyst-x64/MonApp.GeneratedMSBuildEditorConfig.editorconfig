@@ -20,13 +20,23 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = MonApp
-build_property.ProjectDir = C:\Users\basti\Desktop\brassage\App\
+build_property.ProjectDir = C:\Users\basti\Desktop\brassage\App_brassage\App\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.EffectiveAnalysisLevelStyle = 10.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/basti/Desktop/brassage/App/App.xaml]
+[C:/Users/basti/Desktop/brassage/App_brassage/App/AjoutIngredient.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MonApp.AjoutIngredient.xaml
+build_metadata.AdditionalFiles.TargetPath = AjoutIngredient.xaml
+build_metadata.AdditionalFiles.RelativePath = AjoutIngredient.xaml
+build_metadata.AdditionalFiles.Inflator = SourceGen
+build_metadata.AdditionalFiles.NoWarn = 
+build_metadata.AdditionalFiles.EnableDiagnostics = 
+build_metadata.AdditionalFiles.LineInfo = 
+
+[C:/Users/basti/Desktop/brassage/App_brassage/App/App.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = MonApp.App.xaml
 build_metadata.AdditionalFiles.TargetPath = App.xaml
@@ -36,7 +46,7 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[C:/Users/basti/Desktop/brassage/App/AppShell.xaml]
+[C:/Users/basti/Desktop/brassage/App_brassage/App/AppShell.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = MonApp.AppShell.xaml
 build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
@@ -46,7 +56,227 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[C:/Users/basti/Desktop/brassage/App/MainPage.xaml]
+[C:/Users/basti/Desktop/brassage/App_brassage/App/creationRecetteFront/additifs.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MonApp.creationRecetteFront.additifs.xaml
+build_metadata.AdditionalFiles.TargetPath = creationRecetteFront\additifs.xaml
+build_metadata.AdditionalFiles.RelativePath = creationRecetteFront\additifs.xaml
+build_metadata.AdditionalFiles.Inflator = SourceGen
+build_metadata.AdditionalFiles.NoWarn = 
+build_metadata.AdditionalFiles.EnableDiagnostics = 
+build_metadata.AdditionalFiles.LineInfo = 
+
+[C:/Users/basti/Desktop/brassage/App_brassage/App/creationRecetteFront/eauEmpatage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MonApp.creationRecetteFront.eauEmpatage.xaml
+build_metadata.AdditionalFiles.TargetPath = creationRecetteFront\eauEmpatage.xaml
+build_metadata.AdditionalFiles.RelativePath = creationRecetteFront\eauEmpatage.xaml
+build_metadata.AdditionalFiles.Inflator = SourceGen
+build_metadata.AdditionalFiles.NoWarn = 
+build_metadata.AdditionalFiles.EnableDiagnostics = 
+build_metadata.AdditionalFiles.LineInfo = 
+
+[C:/Users/basti/Desktop/brassage/App_brassage/App/creationRecetteFront/grain.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MonApp.creationRecetteFront.grain.xaml
+build_metadata.AdditionalFiles.TargetPath = creationRecetteFront\grain.xaml
+build_metadata.AdditionalFiles.RelativePath = creationRecetteFront\grain.xaml
+build_metadata.AdditionalFiles.Inflator = SourceGen
+build_metadata.AdditionalFiles.NoWarn = 
+build_metadata.AdditionalFiles.EnableDiagnostics = 
+build_metadata.AdditionalFiles.LineInfo = 
+
+[C:/Users/basti/Desktop/brassage/App_brassage/App/creationRecetteFront/houblons.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MonApp.creationRecetteFront.houblons.xaml
+build_metadata.AdditionalFiles.TargetPath = creationRecetteFront\houblons.xaml
+build_metadata.AdditionalFiles.RelativePath = creationRecetteFront\houblons.xaml
+build_metadata.AdditionalFiles.Inflator = SourceGen
+build_metadata.AdditionalFiles.NoWarn = 
+build_metadata.AdditionalFiles.EnableDiagnostics = 
+build_metadata.AdditionalFiles.LineInfo = 
+
+[C:/Users/basti/Desktop/brassage/App_brassage/App/creationRecetteFront/Milieu.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MonApp.creationRecetteFront.Milieu.xaml
+build_metadata.AdditionalFiles.TargetPath = creationRecetteFront\Milieu.xaml
+build_metadata.AdditionalFiles.RelativePath = creationRecetteFront\Milieu.xaml
+build_metadata.AdditionalFiles.Inflator = SourceGen
+build_metadata.AdditionalFiles.NoWarn = 
+build_metadata.AdditionalFiles.EnableDiagnostics = 
+build_metadata.AdditionalFiles.LineInfo = 
+
+[C:/Users/basti/Desktop/brassage/App_brassage/App/creationRecetteFront/nomRecette.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MonApp.creationRecetteFront.nomRecette.xaml
+build_metadata.AdditionalFiles.TargetPath = creationRecetteFront\nomRecette.xaml
+build_metadata.AdditionalFiles.RelativePath = creationRecetteFront\nomRecette.xaml
+build_metadata.AdditionalFiles.Inflator = SourceGen
+build_metadata.AdditionalFiles.NoWarn = 
+build_metadata.AdditionalFiles.EnableDiagnostics = 
+build_metadata.AdditionalFiles.LineInfo = 
+
+[C:/Users/basti/Desktop/brassage/App_brassage/App/creationRecetteFront/timerEbulition.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MonApp.creationRecetteFront.timerEbulition.xaml
+build_metadata.AdditionalFiles.TargetPath = creationRecetteFront\timerEbulition.xaml
+build_metadata.AdditionalFiles.RelativePath = creationRecetteFront\timerEbulition.xaml
+build_metadata.AdditionalFiles.Inflator = SourceGen
+build_metadata.AdditionalFiles.NoWarn = 
+build_metadata.AdditionalFiles.EnableDiagnostics = 
+build_metadata.AdditionalFiles.LineInfo = 
+
+[C:/Users/basti/Desktop/brassage/App_brassage/App/creationRecetteFront/volumeFinal.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MonApp.creationRecetteFront.volumeFinal.xaml
+build_metadata.AdditionalFiles.TargetPath = creationRecetteFront\volumeFinal.xaml
+build_metadata.AdditionalFiles.RelativePath = creationRecetteFront\volumeFinal.xaml
+build_metadata.AdditionalFiles.Inflator = SourceGen
+build_metadata.AdditionalFiles.NoWarn = 
+build_metadata.AdditionalFiles.EnableDiagnostics = 
+build_metadata.AdditionalFiles.LineInfo = 
+
+[C:/Users/basti/Desktop/brassage/App_brassage/App/DerouleRecette/chaufferMoshOutRecette.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MonApp.DerouleRecette.chaufferMoshOutRecette.xaml
+build_metadata.AdditionalFiles.TargetPath = DerouleRecette\chaufferMoshOutRecette.xaml
+build_metadata.AdditionalFiles.RelativePath = DerouleRecette\chaufferMoshOutRecette.xaml
+build_metadata.AdditionalFiles.Inflator = SourceGen
+build_metadata.AdditionalFiles.NoWarn = 
+build_metadata.AdditionalFiles.EnableDiagnostics = 
+build_metadata.AdditionalFiles.LineInfo = 
+
+[C:/Users/basti/Desktop/brassage/App_brassage/App/DerouleRecette/ebulitionHoublonsRecette.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MonApp.DerouleRecette.ebulitionHoublonsRecette.xaml
+build_metadata.AdditionalFiles.TargetPath = DerouleRecette\ebulitionHoublonsRecette.xaml
+build_metadata.AdditionalFiles.RelativePath = DerouleRecette\ebulitionHoublonsRecette.xaml
+build_metadata.AdditionalFiles.Inflator = SourceGen
+build_metadata.AdditionalFiles.NoWarn = 
+build_metadata.AdditionalFiles.EnableDiagnostics = 
+build_metadata.AdditionalFiles.LineInfo = 
+
+[C:/Users/basti/Desktop/brassage/App_brassage/App/DerouleRecette/miseEnFermenteurRecette.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MonApp.DerouleRecette.miseEnFermenteurRecette.xaml
+build_metadata.AdditionalFiles.TargetPath = DerouleRecette\miseEnFermenteurRecette.xaml
+build_metadata.AdditionalFiles.RelativePath = DerouleRecette\miseEnFermenteurRecette.xaml
+build_metadata.AdditionalFiles.Inflator = SourceGen
+build_metadata.AdditionalFiles.NoWarn = 
+build_metadata.AdditionalFiles.EnableDiagnostics = 
+build_metadata.AdditionalFiles.LineInfo = 
+
+[C:/Users/basti/Desktop/brassage/App_brassage/App/DerouleRecette/peserEauEmpatageRecette.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MonApp.DerouleRecette.peserEauEmpatageRecette.xaml
+build_metadata.AdditionalFiles.TargetPath = DerouleRecette\peserEauEmpatageRecette.xaml
+build_metadata.AdditionalFiles.RelativePath = DerouleRecette\peserEauEmpatageRecette.xaml
+build_metadata.AdditionalFiles.Inflator = SourceGen
+build_metadata.AdditionalFiles.NoWarn = 
+build_metadata.AdditionalFiles.EnableDiagnostics = 
+build_metadata.AdditionalFiles.LineInfo = 
+
+[C:/Users/basti/Desktop/brassage/App_brassage/App/DerouleRecette/peserGrainsRecette.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MonApp.DerouleRecette.peserGrainsRecette.xaml
+build_metadata.AdditionalFiles.TargetPath = DerouleRecette\peserGrainsRecette.xaml
+build_metadata.AdditionalFiles.RelativePath = DerouleRecette\peserGrainsRecette.xaml
+build_metadata.AdditionalFiles.Inflator = SourceGen
+build_metadata.AdditionalFiles.NoWarn = 
+build_metadata.AdditionalFiles.EnableDiagnostics = 
+build_metadata.AdditionalFiles.LineInfo = 
+
+[C:/Users/basti/Desktop/brassage/App_brassage/App/DerouleRecette/rincage1Recette.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MonApp.DerouleRecette.rincage1Recette.xaml
+build_metadata.AdditionalFiles.TargetPath = DerouleRecette\rincage1Recette.xaml
+build_metadata.AdditionalFiles.RelativePath = DerouleRecette\rincage1Recette.xaml
+build_metadata.AdditionalFiles.Inflator = SourceGen
+build_metadata.AdditionalFiles.NoWarn = 
+build_metadata.AdditionalFiles.EnableDiagnostics = 
+build_metadata.AdditionalFiles.LineInfo = 
+
+[C:/Users/basti/Desktop/brassage/App_brassage/App/DerouleRecette/rincage2Recette.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MonApp.DerouleRecette.rincage2Recette.xaml
+build_metadata.AdditionalFiles.TargetPath = DerouleRecette\rincage2Recette.xaml
+build_metadata.AdditionalFiles.RelativePath = DerouleRecette\rincage2Recette.xaml
+build_metadata.AdditionalFiles.Inflator = SourceGen
+build_metadata.AdditionalFiles.NoWarn = 
+build_metadata.AdditionalFiles.EnableDiagnostics = 
+build_metadata.AdditionalFiles.LineInfo = 
+
+[C:/Users/basti/Desktop/brassage/App_brassage/App/DerouleRecette/rincage3Recette.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MonApp.DerouleRecette.rincage3Recette.xaml
+build_metadata.AdditionalFiles.TargetPath = DerouleRecette\rincage3Recette.xaml
+build_metadata.AdditionalFiles.RelativePath = DerouleRecette\rincage3Recette.xaml
+build_metadata.AdditionalFiles.Inflator = SourceGen
+build_metadata.AdditionalFiles.NoWarn = 
+build_metadata.AdditionalFiles.EnableDiagnostics = 
+build_metadata.AdditionalFiles.LineInfo = 
+
+[C:/Users/basti/Desktop/brassage/App_brassage/App/DerouleRecette/selectionRecette.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MonApp.DerouleRecette.selectionRecette.xaml
+build_metadata.AdditionalFiles.TargetPath = DerouleRecette\selectionRecette.xaml
+build_metadata.AdditionalFiles.RelativePath = DerouleRecette\selectionRecette.xaml
+build_metadata.AdditionalFiles.Inflator = SourceGen
+build_metadata.AdditionalFiles.NoWarn = 
+build_metadata.AdditionalFiles.EnableDiagnostics = 
+build_metadata.AdditionalFiles.LineInfo = 
+
+[C:/Users/basti/Desktop/brassage/App_brassage/App/DerouleRecette/timer1Recette.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MonApp.DerouleRecette.timer1Recette.xaml
+build_metadata.AdditionalFiles.TargetPath = DerouleRecette\timer1Recette.xaml
+build_metadata.AdditionalFiles.RelativePath = DerouleRecette\timer1Recette.xaml
+build_metadata.AdditionalFiles.Inflator = SourceGen
+build_metadata.AdditionalFiles.NoWarn = 
+build_metadata.AdditionalFiles.EnableDiagnostics = 
+build_metadata.AdditionalFiles.LineInfo = 
+
+[C:/Users/basti/Desktop/brassage/App_brassage/App/DerouleRecette/timer2Recette.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MonApp.DerouleRecette.timer2Recette.xaml
+build_metadata.AdditionalFiles.TargetPath = DerouleRecette\timer2Recette.xaml
+build_metadata.AdditionalFiles.RelativePath = DerouleRecette\timer2Recette.xaml
+build_metadata.AdditionalFiles.Inflator = SourceGen
+build_metadata.AdditionalFiles.NoWarn = 
+build_metadata.AdditionalFiles.EnableDiagnostics = 
+build_metadata.AdditionalFiles.LineInfo = 
+
+[C:/Users/basti/Desktop/brassage/App_brassage/App/DerouleRecette/timer3Recette.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MonApp.DerouleRecette.timer3Recette.xaml
+build_metadata.AdditionalFiles.TargetPath = DerouleRecette\timer3Recette.xaml
+build_metadata.AdditionalFiles.RelativePath = DerouleRecette\timer3Recette.xaml
+build_metadata.AdditionalFiles.Inflator = SourceGen
+build_metadata.AdditionalFiles.NoWarn = 
+build_metadata.AdditionalFiles.EnableDiagnostics = 
+build_metadata.AdditionalFiles.LineInfo = 
+
+[C:/Users/basti/Desktop/brassage/App_brassage/App/DerouleRecette/timer4Recette.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MonApp.DerouleRecette.timer4Recette.xaml
+build_metadata.AdditionalFiles.TargetPath = DerouleRecette\timer4Recette.xaml
+build_metadata.AdditionalFiles.RelativePath = DerouleRecette\timer4Recette.xaml
+build_metadata.AdditionalFiles.Inflator = SourceGen
+build_metadata.AdditionalFiles.NoWarn = 
+build_metadata.AdditionalFiles.EnableDiagnostics = 
+build_metadata.AdditionalFiles.LineInfo = 
+
+[C:/Users/basti/Desktop/brassage/App_brassage/App/DerouleRecette/timerEbulitionRecette.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MonApp.DerouleRecette.timerEbulitionRecette.xaml
+build_metadata.AdditionalFiles.TargetPath = DerouleRecette\timerEbulitionRecette.xaml
+build_metadata.AdditionalFiles.RelativePath = DerouleRecette\timerEbulitionRecette.xaml
+build_metadata.AdditionalFiles.Inflator = SourceGen
+build_metadata.AdditionalFiles.NoWarn = 
+build_metadata.AdditionalFiles.EnableDiagnostics = 
+build_metadata.AdditionalFiles.LineInfo = 
+
+[C:/Users/basti/Desktop/brassage/App_brassage/App/MainPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = MonApp.MainPage.xaml
 build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
@@ -56,7 +286,7 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[C:/Users/basti/Desktop/brassage/App/Resources/Styles/Colors.xaml]
+[C:/Users/basti/Desktop/brassage/App_brassage/App/Resources/Styles/Colors.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = MonApp.Resources.Styles.Colors.xaml
 build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
@@ -66,7 +296,7 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[C:/Users/basti/Desktop/brassage/App/Resources/Styles/Styles.xaml]
+[C:/Users/basti/Desktop/brassage/App_brassage/App/Resources/Styles/Styles.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = MonApp.Resources.Styles.Styles.xaml
 build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml

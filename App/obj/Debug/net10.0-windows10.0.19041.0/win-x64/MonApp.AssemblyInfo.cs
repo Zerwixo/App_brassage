@@ -17,7 +17,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MonApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+dd332ba2a1aed955d7d0bb39a8536dba571e8e0f")]
 [assembly: System.Reflection.AssemblyProductAttribute("MonApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MonApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

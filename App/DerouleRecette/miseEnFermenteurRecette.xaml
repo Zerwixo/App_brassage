@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MonApp.MiseEnFermenteurRecettePage"
+             Title="Mise En Fermenteur">
+
+    <Grid Padding="24" RowDefinitions="Auto,*,Auto" RowSpacing="20">
+        <Button Grid.Row="0"
+                Text="Retour"
+                FontSize="14"
+                HorizontalOptions="Start"
+                Clicked="Retour_Clicked" />
+
+        <VerticalStackLayout Grid.Row="1" Spacing="12">
+            <Label Text="Mise en fermenteur" Style="{StaticResource Headline}" />
+            <Label x:Name="nomRecetteLabel" />
+            <Label Text="Transferer le moût en fermenteur" FontSize="16" />
+            <CheckBox x:Name="fermenteurCheck" CheckedChanged="FermenteurCheck_Changed" />
+        </VerticalStackLayout>
+
+        <Button Grid.Row="2"
+                x:Name="validerButton"
+                Text="Valider"
+                IsEnabled="False"
+                Clicked="Valider_Clicked"
+                HorizontalOptions="Fill" />
+    </Grid>
+
+</ContentPage>

@@ -23,6 +23,20 @@
                 SemanticProperties.Hint="Va vers la page de création de recette"
                 Clicked="GoToCreationRecette"
                 HorizontalOptions="Fill" />
+
+            <Button
+                x:Name="DemarrerRecette"
+                Text="Demarrer recette"
+                SemanticProperties.Hint="Va vers la page de selection de recette"
+                Clicked="GoToDerouleRecette"
+                HorizontalOptions="Fill" />
+
+            <Button
+                x:Name="AjoutIngredient"
+                Text="Ajouter un nouvel ingredient" 
+                SemanticProperties.Hint="Va vers la page de création d'ingredient"
+                Clicked="GoToAjoutIngredient"
+                HorizontalOptions="Fill" />
         </VerticalStackLayout>
     </ScrollView>
 
